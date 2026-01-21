@@ -14,4 +14,4 @@
 | **CDA** | Video Suites | — | Fine Arts Students | — | — |
 | **CDA** | Sound Suites | — | Fine Arts Students | — | — |
 | **CDA** | Recording Studio | — | Fine Arts Students | — | — |
-| **MDes** | Sensor Lab | — | MDes, CART, DART | — | — |
+| **MDes** | Sensor Lab | — | MDes, CART, DART | — | [Website](https://www.concordia.ca/finearts/design/facilities/sensor.html) |

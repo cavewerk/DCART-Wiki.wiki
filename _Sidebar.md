@@ -1,3 +1,5 @@
+[[Home]]
+
 **Resources**
 
 [[Studios and Workspaces]]
